@@ -208,7 +208,7 @@ function cdnPrefixImages(): Plugin {
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
   return {
-    base: 'https://github.com/ibrahim-oo7/gestion-conflits.git',
+    base: '/gestion-conflits/',
     server: {
       host: "::",
       port: 8080,
